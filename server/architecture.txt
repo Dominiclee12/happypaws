@@ -1,0 +1,16 @@
+1. Core Features
+-User registration & login [ ]
+-Browse products (pet food, toys, etc.) [ ]
+-View product details [ ]
+-Add to cart [ ]
+-Checkout (no real payment needed) [ ]
+-Admin can:
+    Add/edit/delete products [ ]
+
+2. Tech Stack
+Frontend: React
+Backend: MySQL + Nodejs + Express (API)
+
+3. Design System (database structure)
+
+4. Plan API

@@ -1,0 +1,36 @@
+Pages
+1. Public
+- Home
+- Product Details
+- Login
+- Register
+
+2. User
+- Cart
+- Checkout
+
+3. Admin
+- Product Management (CRUD)
+
+Layout
+Nav (logo, Home, Cart, Login/Logout)
+Main
+Footer (optional)
+
+Folder Structure
+src/
+    components/
+        Navbar
+        ProductCard
+    pages/
+        Home
+        ProductDetail
+        Cart
+        Login
+        Register
+        AdminProducts
+    services/
+
+
+5/5/26
+-learned how to create a good project structure and layout for a website
